@@ -8,7 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 > **Duration:** October 21, 2026 – January 31, 2027 (103 Days)  
 > **Pacing Strategy:** High-velocity weekday sprints (6/day) + Sunday catch-up buffers (2/day + buffer) + Exam streak keepers (1/day).
 
-[![Progress](https://img.shields.io/badge/Progress-0%2F450%20(0%25)-blue.svg)]()
+[![Progress](https://img.shields.io/badge/Progress-0%2F450%20(0.0%25)-blue.svg)]()
 [![Milestone 1](https://img.shields.io/badge/Milestone%201-0%2F150-orange.svg)]()
 [![Milestone 2](https://img.shields.io/badge/Milestone%202-0%2F150-yellow.svg)]()
 [![Milestone 3](https://img.shields.io/badge/Milestone%203-0%2F150-green.svg)]()
