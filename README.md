@@ -542,3 +542,19 @@ Problems strictly follow conceptual prerequisites (0 circular dependencies):
 
 ## 🔄 LeetHub Automatic Sync
 When you solve and submit any problem on [LeetCode](https://leetcode.com/), the [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0) Chrome extension automatically commits your accepted code and explanation into this repository in folders organized as `####-problem-slug/`.
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/janak1284/LeetCode-Archive/tree/master/0217-contains-duplicate) |
+## Hash Table
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/janak1284/LeetCode-Archive/tree/master/0217-contains-duplicate) |
+## Sorting
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/janak1284/LeetCode-Archive/tree/master/0217-contains-duplicate) |
+<!---LeetCode Topics End-->
