@@ -564,6 +564,7 @@ When you solve and submit any problem on [LeetCode](https://leetcode.com/), the 
 ## String
 |  |
 | ------- |
+| [0058-length-of-last-word](https://github.com/janak1284/LeetCode-Archive/tree/master/0058-length-of-last-word) |
 | [0242-valid-anagram](https://github.com/janak1284/LeetCode-Archive/tree/master/0242-valid-anagram) |
 | [0392-is-subsequence](https://github.com/janak1284/LeetCode-Archive/tree/master/0392-is-subsequence) |
 ## Simulation
