@@ -549,6 +549,7 @@ When you solve and submit any problem on [LeetCode](https://leetcode.com/), the 
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/janak1284/LeetCode-Archive/tree/master/0217-contains-duplicate) |
+| [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/janak1284/LeetCode-Archive/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1929-concatenation-of-array](https://github.com/janak1284/LeetCode-Archive/tree/master/1929-concatenation-of-array) |
 ## Hash Table
 |  |
