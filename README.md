@@ -549,6 +549,7 @@ When you solve and submit any problem on [LeetCode](https://leetcode.com/), the 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/janak1284/LeetCode-Archive/tree/master/0001-two-sum) |
+| [0014-longest-common-prefix](https://github.com/janak1284/LeetCode-Archive/tree/master/0014-longest-common-prefix) |
 | [0217-contains-duplicate](https://github.com/janak1284/LeetCode-Archive/tree/master/0217-contains-duplicate) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/janak1284/LeetCode-Archive/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1929-concatenation-of-array](https://github.com/janak1284/LeetCode-Archive/tree/master/1929-concatenation-of-array) |
@@ -566,6 +567,7 @@ When you solve and submit any problem on [LeetCode](https://leetcode.com/), the 
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/janak1284/LeetCode-Archive/tree/master/0014-longest-common-prefix) |
 | [0058-length-of-last-word](https://github.com/janak1284/LeetCode-Archive/tree/master/0058-length-of-last-word) |
 | [0242-valid-anagram](https://github.com/janak1284/LeetCode-Archive/tree/master/0242-valid-anagram) |
 | [0392-is-subsequence](https://github.com/janak1284/LeetCode-Archive/tree/master/0392-is-subsequence) |
@@ -581,4 +583,8 @@ When you solve and submit any problem on [LeetCode](https://leetcode.com/), the 
 |  |
 | ------- |
 | [0392-is-subsequence](https://github.com/janak1284/LeetCode-Archive/tree/master/0392-is-subsequence) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/janak1284/LeetCode-Archive/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
