@@ -8,8 +8,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 > **Duration:** October 21, 2026 – January 31, 2027 (103 Days)  
 > **Pacing Strategy:** High-velocity weekday sprints (6/day) + Sunday catch-up buffers (2/day + buffer) + Exam streak keepers (1/day).
 
-[![Progress](https://img.shields.io/badge/Progress-4%2F450%20(0.9%25)-blue.svg)]()
-[![Milestone 1](https://img.shields.io/badge/Milestone%201-4%2F150-orange.svg)]()
+[![Progress](https://img.shields.io/badge/Progress-5%2F450%20(1.1%25)-blue.svg)]()
+[![Milestone 1](https://img.shields.io/badge/Milestone%201-5%2F150-orange.svg)]()
 [![Milestone 2](https://img.shields.io/badge/Milestone%202-0%2F150-yellow.svg)]()
 [![Milestone 3](https://img.shields.io/badge/Milestone%203-0%2F150-green.svg)]()
 
@@ -67,7 +67,7 @@ Problems strictly follow conceptual prerequisites (0 circular dependencies):
 | 2 | `2026-10-21` | Wed | 🚀 Kickoff Night | Arrays & Hashing | **Valid Anagram** | 🟢 Easy | [Solve Problem](https://leetcode.com/problems/valid-anagram/) | [x] |
 | 3 | `2026-10-22` | Thu | ⚡ Sprint | Arrays & Hashing | **Concatenation of Array** | 🟢 Easy | [Solve Problem](https://leetcode.com/problems/concatenation-of-array/) | [x] |
 | 4 | `2026-10-22` | Thu | ⚡ Sprint | Arrays & Hashing | **Replace Elements With Greatest Element On Right Side** | 🟢 Easy | [Solve Problem](https://leetcode.com/problems/replace-elements-with-greatest-element-on-right-side/) | [x] |
-| 5 | `2026-10-22` | Thu | ⚡ Sprint | Arrays & Hashing | **Is Subsequence** | 🟢 Easy | [Solve Problem](https://leetcode.com/problems/is-subsequence/) | [ ] |
+| 5 | `2026-10-22` | Thu | ⚡ Sprint | Arrays & Hashing | **Is Subsequence** | 🟢 Easy | [Solve Problem](https://leetcode.com/problems/is-subsequence/) | [x] |
 | 6 | `2026-10-22` | Thu | ⚡ Sprint | Arrays & Hashing | **Length of Last Word** | 🟢 Easy | [Solve Problem](https://leetcode.com/problems/length-of-last-word/) | [ ] |
 | 7 | `2026-10-22` | Thu | ⚡ Sprint | Arrays & Hashing | **Two Sum** | 🟢 Easy | [Solve Problem](https://leetcode.com/problems/two-sum/) | [ ] |
 | 8 | `2026-10-22` | Thu | ⚡ Sprint | Arrays & Hashing | **Longest Common Prefix** | 🟢 Easy | [Solve Problem](https://leetcode.com/problems/longest-common-prefix/) | [ ] |
