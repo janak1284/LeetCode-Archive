@@ -6,11 +6,7 @@ class Solution(object):
         :rtype: bool
         """
         i=0
-        if len(s)==0:
-            return True
-        for x in t:
-            if s[i]==x:
+        for char in t:
+            if i<len(s) and s[i]==char:
                 i+=1
-            if i==len(s):
-                return True
-        return False
+        return i == len(s)
