@@ -8,8 +8,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 > **Duration:** October 21, 2026 – January 31, 2027 (103 Days)  
 > **Pacing Strategy:** High-velocity weekday sprints (6/day) + Sunday catch-up buffers (2/day + buffer) + Exam streak keepers (1/day).
 
-[![Progress](https://img.shields.io/badge/Progress-8%2F450%20(1.8%25)-blue.svg)]()
-[![Milestone 1](https://img.shields.io/badge/Milestone%201-8%2F150-orange.svg)]()
+[![Progress](https://img.shields.io/badge/Progress-9%2F450%20(2.0%25)-blue.svg)]()
+[![Milestone 1](https://img.shields.io/badge/Milestone%201-9%2F150-orange.svg)]()
 [![Milestone 2](https://img.shields.io/badge/Milestone%202-0%2F150-yellow.svg)]()
 [![Milestone 3](https://img.shields.io/badge/Milestone%203-0%2F150-green.svg)]()
 
@@ -71,7 +71,7 @@ Problems strictly follow conceptual prerequisites (0 circular dependencies):
 | 6 | `2026-10-22` | Thu | ⚡ Sprint | Arrays & Hashing | **Length of Last Word** | 🟢 Easy | [Solve Problem](https://leetcode.com/problems/length-of-last-word/) | [x] |
 | 7 | `2026-10-22` | Thu | ⚡ Sprint | Arrays & Hashing | **Two Sum** | 🟢 Easy | [Solve Problem](https://leetcode.com/problems/two-sum/) | [x] |
 | 8 | `2026-10-22` | Thu | ⚡ Sprint | Arrays & Hashing | **Longest Common Prefix** | 🟢 Easy | [Solve Problem](https://leetcode.com/problems/longest-common-prefix/) | [x] |
-| 9 | `2026-10-23` | Fri | ⚡ Sprint | Arrays & Hashing | **Group Anagrams** | 🟡 Medium | [Solve Problem](https://leetcode.com/problems/group-anagrams/) | [ ] |
+| 9 | `2026-10-23` | Fri | ⚡ Sprint | Arrays & Hashing | **Group Anagrams** | 🟡 Medium | [Solve Problem](https://leetcode.com/problems/group-anagrams/) | [x] |
 | 10 | `2026-10-23` | Fri | ⚡ Sprint | Arrays & Hashing | **Pascals Triangle** | 🟢 Easy | [Solve Problem](https://leetcode.com/problems/pascals-triangle/) | [ ] |
 | 11 | `2026-10-23` | Fri | ⚡ Sprint | Arrays & Hashing | **Remove Element** | 🟢 Easy | [Solve Problem](https://leetcode.com/problems/remove-element/) | [ ] |
 | 12 | `2026-10-23` | Fri | ⚡ Sprint | Arrays & Hashing | **Unique Email Addresses** | 🟢 Easy | [Solve Problem](https://leetcode.com/problems/unique-email-addresses/) | [ ] |
