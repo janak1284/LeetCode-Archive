@@ -6,8 +6,6 @@ class Solution(object):
         """
         anagram_map = defaultdict(list)
         for s in strs:
-            count = [0]*26
-            for char in s:
-                count[ord(char)-ord('a')]+=1
-            anagram_map[tuple(count)].append(s)
+            sorteds = "".join(sorted(s))
+            anagram_map[sorteds].append(s)
         return list(anagram_map.values())
