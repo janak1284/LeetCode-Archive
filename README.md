@@ -8,8 +8,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 > **Duration:** October 21, 2026 – January 31, 2027 (103 Days)  
 > **Pacing Strategy:** High-velocity weekday sprints (6/day) + Sunday catch-up buffers (2/day + buffer) + Exam streak keepers (1/day).
 
-[![Progress](https://img.shields.io/badge/Progress-12%2F450%20(2.7%25)-blue.svg)]()
-[![Milestone 1](https://img.shields.io/badge/Milestone%201-12%2F150-orange.svg)]()
+[![Progress](https://img.shields.io/badge/Progress-13%2F450%20(2.9%25)-blue.svg)]()
+[![Milestone 1](https://img.shields.io/badge/Milestone%201-13%2F150-orange.svg)]()
 [![Milestone 2](https://img.shields.io/badge/Milestone%202-0%2F150-yellow.svg)]()
 [![Milestone 3](https://img.shields.io/badge/Milestone%203-0%2F150-green.svg)]()
 
@@ -75,7 +75,7 @@ Problems strictly follow conceptual prerequisites (0 circular dependencies):
 | 10 | `2026-10-23` | Fri | ⚡ Sprint | Arrays & Hashing | **Pascals Triangle** | 🟢 Easy | [Solve Problem](https://leetcode.com/problems/pascals-triangle/) | [x] |
 | 11 | `2026-10-23` | Fri | ⚡ Sprint | Arrays & Hashing | **Remove Element** | 🟢 Easy | [Solve Problem](https://leetcode.com/problems/remove-element/) | [x] |
 | 12 | `2026-10-23` | Fri | ⚡ Sprint | Arrays & Hashing | **Unique Email Addresses** | 🟢 Easy | [Solve Problem](https://leetcode.com/problems/unique-email-addresses/) | [x] |
-| 13 | `2026-10-23` | Fri | ⚡ Sprint | Arrays & Hashing | **Isomorphic Strings** | 🟢 Easy | [Solve Problem](https://leetcode.com/problems/isomorphic-strings/) | [ ] |
+| 13 | `2026-10-23` | Fri | ⚡ Sprint | Arrays & Hashing | **Isomorphic Strings** | 🟢 Easy | [Solve Problem](https://leetcode.com/problems/isomorphic-strings/) | [x] |
 | 14 | `2026-10-23` | Fri | ⚡ Sprint | Arrays & Hashing | **Can Place Flowers** | 🟢 Easy | [Solve Problem](https://leetcode.com/problems/can-place-flowers/) | [ ] |
 | 15 | `2026-10-24` | Sat | ⚡ Sprint | Arrays & Hashing | **Majority Element** | 🟢 Easy | [Solve Problem](https://leetcode.com/problems/majority-element/) | [ ] |
 | 16 | `2026-10-24` | Sat | ⚡ Sprint | Arrays & Hashing | **Next Greater Element I** | 🟢 Easy | [Solve Problem](https://leetcode.com/problems/next-greater-element-i/) | [ ] |
