@@ -554,6 +554,7 @@ When you solve and submit any problem on [LeetCode](https://leetcode.com/), the 
 | [0049-group-anagrams](https://github.com/janak1284/LeetCode-Archive/tree/master/0049-group-anagrams) |
 | [0118-pascals-triangle](https://github.com/janak1284/LeetCode-Archive/tree/master/0118-pascals-triangle) |
 | [0217-contains-duplicate](https://github.com/janak1284/LeetCode-Archive/tree/master/0217-contains-duplicate) |
+| [0605-can-place-flowers](https://github.com/janak1284/LeetCode-Archive/tree/master/0605-can-place-flowers) |
 | [0929-unique-email-addresses](https://github.com/janak1284/LeetCode-Archive/tree/master/0929-unique-email-addresses) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/janak1284/LeetCode-Archive/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1929-concatenation-of-array](https://github.com/janak1284/LeetCode-Archive/tree/master/1929-concatenation-of-array) |
@@ -600,4 +601,8 @@ When you solve and submit any problem on [LeetCode](https://leetcode.com/), the 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/janak1284/LeetCode-Archive/tree/master/0014-longest-common-prefix) |
+## Greedy
+|  |
+| ------- |
+| [0605-can-place-flowers](https://github.com/janak1284/LeetCode-Archive/tree/master/0605-can-place-flowers) |
 <!---LeetCode Topics End-->
