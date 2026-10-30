@@ -553,6 +553,7 @@ When you solve and submit any problem on [LeetCode](https://leetcode.com/), the 
 | [0027-remove-element](https://github.com/janak1284/LeetCode-Archive/tree/master/0027-remove-element) |
 | [0049-group-anagrams](https://github.com/janak1284/LeetCode-Archive/tree/master/0049-group-anagrams) |
 | [0118-pascals-triangle](https://github.com/janak1284/LeetCode-Archive/tree/master/0118-pascals-triangle) |
+| [0169-majority-element](https://github.com/janak1284/LeetCode-Archive/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/janak1284/LeetCode-Archive/tree/master/0217-contains-duplicate) |
 | [0605-can-place-flowers](https://github.com/janak1284/LeetCode-Archive/tree/master/0605-can-place-flowers) |
 | [0929-unique-email-addresses](https://github.com/janak1284/LeetCode-Archive/tree/master/0929-unique-email-addresses) |
@@ -563,6 +564,7 @@ When you solve and submit any problem on [LeetCode](https://leetcode.com/), the 
 | ------- |
 | [0001-two-sum](https://github.com/janak1284/LeetCode-Archive/tree/master/0001-two-sum) |
 | [0049-group-anagrams](https://github.com/janak1284/LeetCode-Archive/tree/master/0049-group-anagrams) |
+| [0169-majority-element](https://github.com/janak1284/LeetCode-Archive/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/janak1284/LeetCode-Archive/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/janak1284/LeetCode-Archive/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/janak1284/LeetCode-Archive/tree/master/0242-valid-anagram) |
@@ -571,6 +573,7 @@ When you solve and submit any problem on [LeetCode](https://leetcode.com/), the 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/janak1284/LeetCode-Archive/tree/master/0049-group-anagrams) |
+| [0169-majority-element](https://github.com/janak1284/LeetCode-Archive/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/janak1284/LeetCode-Archive/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/janak1284/LeetCode-Archive/tree/master/0242-valid-anagram) |
 ## String
@@ -605,4 +608,16 @@ When you solve and submit any problem on [LeetCode](https://leetcode.com/), the 
 |  |
 | ------- |
 | [0605-can-place-flowers](https://github.com/janak1284/LeetCode-Archive/tree/master/0605-can-place-flowers) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/janak1284/LeetCode-Archive/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/janak1284/LeetCode-Archive/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/janak1284/LeetCode-Archive/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
