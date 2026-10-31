@@ -555,6 +555,7 @@ When you solve and submit any problem on [LeetCode](https://leetcode.com/), the 
 | [0118-pascals-triangle](https://github.com/janak1284/LeetCode-Archive/tree/master/0118-pascals-triangle) |
 | [0169-majority-element](https://github.com/janak1284/LeetCode-Archive/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/janak1284/LeetCode-Archive/tree/master/0217-contains-duplicate) |
+| [0496-next-greater-element-i](https://github.com/janak1284/LeetCode-Archive/tree/master/0496-next-greater-element-i) |
 | [0605-can-place-flowers](https://github.com/janak1284/LeetCode-Archive/tree/master/0605-can-place-flowers) |
 | [0929-unique-email-addresses](https://github.com/janak1284/LeetCode-Archive/tree/master/0929-unique-email-addresses) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/janak1284/LeetCode-Archive/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
@@ -568,6 +569,7 @@ When you solve and submit any problem on [LeetCode](https://leetcode.com/), the 
 | [0205-isomorphic-strings](https://github.com/janak1284/LeetCode-Archive/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/janak1284/LeetCode-Archive/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/janak1284/LeetCode-Archive/tree/master/0242-valid-anagram) |
+| [0496-next-greater-element-i](https://github.com/janak1284/LeetCode-Archive/tree/master/0496-next-greater-element-i) |
 | [0929-unique-email-addresses](https://github.com/janak1284/LeetCode-Archive/tree/master/0929-unique-email-addresses) |
 ## Sorting
 |  |
@@ -620,4 +622,12 @@ When you solve and submit any problem on [LeetCode](https://leetcode.com/), the 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/janak1284/LeetCode-Archive/tree/master/0169-majority-element) |
+## Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/janak1284/LeetCode-Archive/tree/master/0496-next-greater-element-i) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/janak1284/LeetCode-Archive/tree/master/0496-next-greater-element-i) |
 <!---LeetCode Topics End-->
