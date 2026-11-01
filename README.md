@@ -557,6 +557,7 @@ When you solve and submit any problem on [LeetCode](https://leetcode.com/), the 
 | [0217-contains-duplicate](https://github.com/janak1284/LeetCode-Archive/tree/master/0217-contains-duplicate) |
 | [0496-next-greater-element-i](https://github.com/janak1284/LeetCode-Archive/tree/master/0496-next-greater-element-i) |
 | [0605-can-place-flowers](https://github.com/janak1284/LeetCode-Archive/tree/master/0605-can-place-flowers) |
+| [0724-find-pivot-index](https://github.com/janak1284/LeetCode-Archive/tree/master/0724-find-pivot-index) |
 | [0929-unique-email-addresses](https://github.com/janak1284/LeetCode-Archive/tree/master/0929-unique-email-addresses) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/janak1284/LeetCode-Archive/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1929-concatenation-of-array](https://github.com/janak1284/LeetCode-Archive/tree/master/1929-concatenation-of-array) |
@@ -630,4 +631,8 @@ When you solve and submit any problem on [LeetCode](https://leetcode.com/), the 
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/janak1284/LeetCode-Archive/tree/master/0496-next-greater-element-i) |
+## Prefix Sum
+|  |
+| ------- |
+| [0724-find-pivot-index](https://github.com/janak1284/LeetCode-Archive/tree/master/0724-find-pivot-index) |
 <!---LeetCode Topics End-->
