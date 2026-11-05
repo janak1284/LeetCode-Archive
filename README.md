@@ -8,8 +8,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 > **Duration:** October 21, 2026 – January 31, 2027 (103 Days)  
 > **Pacing Strategy:** High-velocity weekday sprints (6/day) + Sunday catch-up buffers (2/day + buffer) + Exam streak keepers (1/day).
 
-[![Progress](https://img.shields.io/badge/Progress-17%2F450%20(3.8%25)-blue.svg)]()
-[![Milestone 1](https://img.shields.io/badge/Milestone%201-17%2F150-orange.svg)]()
+[![Progress](https://img.shields.io/badge/Progress-19%2F450%20(4.2%25)-blue.svg)]()
+[![Milestone 1](https://img.shields.io/badge/Milestone%201-19%2F150-orange.svg)]()
 [![Milestone 2](https://img.shields.io/badge/Milestone%202-0%2F150-yellow.svg)]()
 [![Milestone 3](https://img.shields.io/badge/Milestone%203-0%2F150-green.svg)]()
 
@@ -80,8 +80,8 @@ Problems strictly follow conceptual prerequisites (0 circular dependencies):
 | 15 | `2026-10-24` | Sat | ⚡ Sprint | Arrays & Hashing | **Majority Element** | 🟢 Easy | [Solve Problem](https://leetcode.com/problems/majority-element/) | [x] |
 | 16 | `2026-10-24` | Sat | ⚡ Sprint | Arrays & Hashing | **Next Greater Element I** | 🟢 Easy | [Solve Problem](https://leetcode.com/problems/next-greater-element-i/) | [x] |
 | 17 | `2026-10-24` | Sat | ⚡ Sprint | Arrays & Hashing | **Find Pivot Index** | 🟢 Easy | [Solve Problem](https://leetcode.com/problems/find-pivot-index/) | [x] |
-| 18 | `2026-10-24` | Sat | ⚡ Sprint | Arrays & Hashing | **Range Sum Query - Immutable** | 🟢 Easy | [Solve Problem](https://leetcode.com/problems/range-sum-query-immutable/) | [ ] |
-| 19 | `2026-10-24` | Sat | ⚡ Sprint | Arrays & Hashing | **Find All Numbers Disappeared in An Array** | 🟢 Easy | [Solve Problem](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | [ ] |
+| 18 | `2026-10-24` | Sat | ⚡ Sprint | Arrays & Hashing | **Range Sum Query - Immutable** | 🟢 Easy | [Solve Problem](https://leetcode.com/problems/range-sum-query-immutable/) | [x] |
+| 19 | `2026-10-24` | Sat | ⚡ Sprint | Arrays & Hashing | **Find All Numbers Disappeared in An Array** | 🟢 Easy | [Solve Problem](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | [x] |
 | 20 | `2026-10-24` | Sat | ⚡ Sprint | Arrays & Hashing | **Maximum Number of Balloons** | 🟢 Easy | [Solve Problem](https://leetcode.com/problems/maximum-number-of-balloons/) | [ ] |
 | 21 | `2026-10-25` | Sun | 📝 Exam (Streak) | Arrays & Hashing | **Word Pattern** | 🟢 Easy | [Solve Problem](https://leetcode.com/problems/word-pattern/) | [ ] |
 | 22 | `2026-10-26` | Mon | 📝 Exam (Streak) | Arrays & Hashing | **Design HashSet** | 🟢 Easy | [Solve Problem](https://leetcode.com/problems/design-hashset/) | [ ] |
