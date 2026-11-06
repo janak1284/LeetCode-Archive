@@ -5,5 +5,4 @@ class Solution(object):
         :type text: str
         :rtype: int
         """
-        counter = Counter(text)
-        return min(counter['b'], counter["a"],counter["l"]//2, counter["o"]//2 , counter["n"]) 
+        return min(text.count("b"), text.count("a"),text.count("l")//2, text.count("o")//2,text.count("n")) 
