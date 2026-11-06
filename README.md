@@ -575,6 +575,7 @@ When you solve and submit any problem on [LeetCode](https://leetcode.com/), the 
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/janak1284/LeetCode-Archive/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/janak1284/LeetCode-Archive/tree/master/0496-next-greater-element-i) |
 | [0929-unique-email-addresses](https://github.com/janak1284/LeetCode-Archive/tree/master/0929-unique-email-addresses) |
+| [1189-maximum-number-of-balloons](https://github.com/janak1284/LeetCode-Archive/tree/master/1189-maximum-number-of-balloons) |
 ## Sorting
 |  |
 | ------- |
@@ -592,6 +593,7 @@ When you solve and submit any problem on [LeetCode](https://leetcode.com/), the 
 | [0242-valid-anagram](https://github.com/janak1284/LeetCode-Archive/tree/master/0242-valid-anagram) |
 | [0392-is-subsequence](https://github.com/janak1284/LeetCode-Archive/tree/master/0392-is-subsequence) |
 | [0929-unique-email-addresses](https://github.com/janak1284/LeetCode-Archive/tree/master/0929-unique-email-addresses) |
+| [1189-maximum-number-of-balloons](https://github.com/janak1284/LeetCode-Archive/tree/master/1189-maximum-number-of-balloons) |
 ## Simulation
 |  |
 | ------- |
@@ -622,6 +624,7 @@ When you solve and submit any problem on [LeetCode](https://leetcode.com/), the 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/janak1284/LeetCode-Archive/tree/master/0169-majority-element) |
+| [1189-maximum-number-of-balloons](https://github.com/janak1284/LeetCode-Archive/tree/master/1189-maximum-number-of-balloons) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
