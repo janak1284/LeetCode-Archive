@@ -572,6 +572,7 @@ When you solve and submit any problem on [LeetCode](https://leetcode.com/), the 
 | [0205-isomorphic-strings](https://github.com/janak1284/LeetCode-Archive/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/janak1284/LeetCode-Archive/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/janak1284/LeetCode-Archive/tree/master/0242-valid-anagram) |
+| [0290-word-pattern](https://github.com/janak1284/LeetCode-Archive/tree/master/0290-word-pattern) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/janak1284/LeetCode-Archive/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/janak1284/LeetCode-Archive/tree/master/0496-next-greater-element-i) |
 | [0929-unique-email-addresses](https://github.com/janak1284/LeetCode-Archive/tree/master/0929-unique-email-addresses) |
@@ -591,6 +592,7 @@ When you solve and submit any problem on [LeetCode](https://leetcode.com/), the 
 | [0058-length-of-last-word](https://github.com/janak1284/LeetCode-Archive/tree/master/0058-length-of-last-word) |
 | [0205-isomorphic-strings](https://github.com/janak1284/LeetCode-Archive/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/janak1284/LeetCode-Archive/tree/master/0242-valid-anagram) |
+| [0290-word-pattern](https://github.com/janak1284/LeetCode-Archive/tree/master/0290-word-pattern) |
 | [0392-is-subsequence](https://github.com/janak1284/LeetCode-Archive/tree/master/0392-is-subsequence) |
 | [0929-unique-email-addresses](https://github.com/janak1284/LeetCode-Archive/tree/master/0929-unique-email-addresses) |
 | [1189-maximum-number-of-balloons](https://github.com/janak1284/LeetCode-Archive/tree/master/1189-maximum-number-of-balloons) |
