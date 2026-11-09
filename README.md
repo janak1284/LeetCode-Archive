@@ -560,6 +560,7 @@ When you solve and submit any problem on [LeetCode](https://leetcode.com/), the 
 | [0496-next-greater-element-i](https://github.com/janak1284/LeetCode-Archive/tree/master/0496-next-greater-element-i) |
 | [0605-can-place-flowers](https://github.com/janak1284/LeetCode-Archive/tree/master/0605-can-place-flowers) |
 | [0705-design-hashset](https://github.com/janak1284/LeetCode-Archive/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/janak1284/LeetCode-Archive/tree/master/0706-design-hashmap) |
 | [0724-find-pivot-index](https://github.com/janak1284/LeetCode-Archive/tree/master/0724-find-pivot-index) |
 | [0929-unique-email-addresses](https://github.com/janak1284/LeetCode-Archive/tree/master/0929-unique-email-addresses) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/janak1284/LeetCode-Archive/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
@@ -577,6 +578,7 @@ When you solve and submit any problem on [LeetCode](https://leetcode.com/), the 
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/janak1284/LeetCode-Archive/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/janak1284/LeetCode-Archive/tree/master/0496-next-greater-element-i) |
 | [0705-design-hashset](https://github.com/janak1284/LeetCode-Archive/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/janak1284/LeetCode-Archive/tree/master/0706-design-hashmap) |
 | [0929-unique-email-addresses](https://github.com/janak1284/LeetCode-Archive/tree/master/0929-unique-email-addresses) |
 | [1189-maximum-number-of-balloons](https://github.com/janak1284/LeetCode-Archive/tree/master/1189-maximum-number-of-balloons) |
 ## Sorting
@@ -651,12 +653,15 @@ When you solve and submit any problem on [LeetCode](https://leetcode.com/), the 
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/janak1284/LeetCode-Archive/tree/master/0303-range-sum-query-immutable) |
 | [0705-design-hashset](https://github.com/janak1284/LeetCode-Archive/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/janak1284/LeetCode-Archive/tree/master/0706-design-hashmap) |
 ## Linked List
 |  |
 | ------- |
 | [0705-design-hashset](https://github.com/janak1284/LeetCode-Archive/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/janak1284/LeetCode-Archive/tree/master/0706-design-hashmap) |
 ## Hash Function
 |  |
 | ------- |
 | [0705-design-hashset](https://github.com/janak1284/LeetCode-Archive/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/janak1284/LeetCode-Archive/tree/master/0706-design-hashmap) |
 <!---LeetCode Topics End-->
