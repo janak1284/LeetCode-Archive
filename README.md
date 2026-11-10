@@ -562,6 +562,7 @@ When you solve and submit any problem on [LeetCode](https://leetcode.com/), the 
 | [0705-design-hashset](https://github.com/janak1284/LeetCode-Archive/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/janak1284/LeetCode-Archive/tree/master/0706-design-hashmap) |
 | [0724-find-pivot-index](https://github.com/janak1284/LeetCode-Archive/tree/master/0724-find-pivot-index) |
+| [0912-sort-an-array](https://github.com/janak1284/LeetCode-Archive/tree/master/0912-sort-an-array) |
 | [0929-unique-email-addresses](https://github.com/janak1284/LeetCode-Archive/tree/master/0929-unique-email-addresses) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/janak1284/LeetCode-Archive/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1929-concatenation-of-array](https://github.com/janak1284/LeetCode-Archive/tree/master/1929-concatenation-of-array) |
@@ -588,6 +589,7 @@ When you solve and submit any problem on [LeetCode](https://leetcode.com/), the 
 | [0169-majority-element](https://github.com/janak1284/LeetCode-Archive/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/janak1284/LeetCode-Archive/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/janak1284/LeetCode-Archive/tree/master/0242-valid-anagram) |
+| [0912-sort-an-array](https://github.com/janak1284/LeetCode-Archive/tree/master/0912-sort-an-array) |
 ## String
 |  |
 | ------- |
@@ -626,6 +628,7 @@ When you solve and submit any problem on [LeetCode](https://leetcode.com/), the 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/janak1284/LeetCode-Archive/tree/master/0169-majority-element) |
+| [0912-sort-an-array](https://github.com/janak1284/LeetCode-Archive/tree/master/0912-sort-an-array) |
 ## Counting
 |  |
 | ------- |
@@ -664,4 +667,24 @@ When you solve and submit any problem on [LeetCode](https://leetcode.com/), the 
 | ------- |
 | [0705-design-hashset](https://github.com/janak1284/LeetCode-Archive/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/janak1284/LeetCode-Archive/tree/master/0706-design-hashmap) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/janak1284/LeetCode-Archive/tree/master/0912-sort-an-array) |
+## Merge Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/janak1284/LeetCode-Archive/tree/master/0912-sort-an-array) |
+## Bucket Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/janak1284/LeetCode-Archive/tree/master/0912-sort-an-array) |
+## Radix Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/janak1284/LeetCode-Archive/tree/master/0912-sort-an-array) |
+## Counting Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/janak1284/LeetCode-Archive/tree/master/0912-sort-an-array) |
 <!---LeetCode Topics End-->
