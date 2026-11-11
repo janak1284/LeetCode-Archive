@@ -556,6 +556,7 @@ When you solve and submit any problem on [LeetCode](https://leetcode.com/), the 
 | [0169-majority-element](https://github.com/janak1284/LeetCode-Archive/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/janak1284/LeetCode-Archive/tree/master/0217-contains-duplicate) |
 | [0303-range-sum-query-immutable](https://github.com/janak1284/LeetCode-Archive/tree/master/0303-range-sum-query-immutable) |
+| [0347-top-k-frequent-elements](https://github.com/janak1284/LeetCode-Archive/tree/master/0347-top-k-frequent-elements) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/janak1284/LeetCode-Archive/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/janak1284/LeetCode-Archive/tree/master/0496-next-greater-element-i) |
 | [0605-can-place-flowers](https://github.com/janak1284/LeetCode-Archive/tree/master/0605-can-place-flowers) |
@@ -576,6 +577,7 @@ When you solve and submit any problem on [LeetCode](https://leetcode.com/), the 
 | [0217-contains-duplicate](https://github.com/janak1284/LeetCode-Archive/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/janak1284/LeetCode-Archive/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/janak1284/LeetCode-Archive/tree/master/0290-word-pattern) |
+| [0347-top-k-frequent-elements](https://github.com/janak1284/LeetCode-Archive/tree/master/0347-top-k-frequent-elements) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/janak1284/LeetCode-Archive/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/janak1284/LeetCode-Archive/tree/master/0496-next-greater-element-i) |
 | [0705-design-hashset](https://github.com/janak1284/LeetCode-Archive/tree/master/0705-design-hashset) |
@@ -589,6 +591,7 @@ When you solve and submit any problem on [LeetCode](https://leetcode.com/), the 
 | [0169-majority-element](https://github.com/janak1284/LeetCode-Archive/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/janak1284/LeetCode-Archive/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/janak1284/LeetCode-Archive/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/janak1284/LeetCode-Archive/tree/master/0347-top-k-frequent-elements) |
 | [0912-sort-an-array](https://github.com/janak1284/LeetCode-Archive/tree/master/0912-sort-an-array) |
 ## String
 |  |
@@ -628,11 +631,13 @@ When you solve and submit any problem on [LeetCode](https://leetcode.com/), the 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/janak1284/LeetCode-Archive/tree/master/0169-majority-element) |
+| [0347-top-k-frequent-elements](https://github.com/janak1284/LeetCode-Archive/tree/master/0347-top-k-frequent-elements) |
 | [0912-sort-an-array](https://github.com/janak1284/LeetCode-Archive/tree/master/0912-sort-an-array) |
 ## Counting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/janak1284/LeetCode-Archive/tree/master/0169-majority-element) |
+| [0347-top-k-frequent-elements](https://github.com/janak1284/LeetCode-Archive/tree/master/0347-top-k-frequent-elements) |
 | [1189-maximum-number-of-balloons](https://github.com/janak1284/LeetCode-Archive/tree/master/1189-maximum-number-of-balloons) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
@@ -670,6 +675,7 @@ When you solve and submit any problem on [LeetCode](https://leetcode.com/), the 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/janak1284/LeetCode-Archive/tree/master/0347-top-k-frequent-elements) |
 | [0912-sort-an-array](https://github.com/janak1284/LeetCode-Archive/tree/master/0912-sort-an-array) |
 ## Merge Sort
 |  |
@@ -678,6 +684,7 @@ When you solve and submit any problem on [LeetCode](https://leetcode.com/), the 
 ## Bucket Sort
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/janak1284/LeetCode-Archive/tree/master/0347-top-k-frequent-elements) |
 | [0912-sort-an-array](https://github.com/janak1284/LeetCode-Archive/tree/master/0912-sort-an-array) |
 ## Radix Sort
 |  |
@@ -687,4 +694,8 @@ When you solve and submit any problem on [LeetCode](https://leetcode.com/), the 
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/janak1284/LeetCode-Archive/tree/master/0912-sort-an-array) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/janak1284/LeetCode-Archive/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
