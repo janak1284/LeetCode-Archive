@@ -555,6 +555,7 @@ When you solve and submit any problem on [LeetCode](https://leetcode.com/), the 
 | [0118-pascals-triangle](https://github.com/janak1284/LeetCode-Archive/tree/master/0118-pascals-triangle) |
 | [0169-majority-element](https://github.com/janak1284/LeetCode-Archive/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/janak1284/LeetCode-Archive/tree/master/0217-contains-duplicate) |
+| [0238-product-of-array-except-self](https://github.com/janak1284/LeetCode-Archive/tree/master/0238-product-of-array-except-self) |
 | [0303-range-sum-query-immutable](https://github.com/janak1284/LeetCode-Archive/tree/master/0303-range-sum-query-immutable) |
 | [0347-top-k-frequent-elements](https://github.com/janak1284/LeetCode-Archive/tree/master/0347-top-k-frequent-elements) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/janak1284/LeetCode-Archive/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -654,6 +655,7 @@ When you solve and submit any problem on [LeetCode](https://leetcode.com/), the 
 ## Prefix Sum
 |  |
 | ------- |
+| [0238-product-of-array-except-self](https://github.com/janak1284/LeetCode-Archive/tree/master/0238-product-of-array-except-self) |
 | [0303-range-sum-query-immutable](https://github.com/janak1284/LeetCode-Archive/tree/master/0303-range-sum-query-immutable) |
 | [0724-find-pivot-index](https://github.com/janak1284/LeetCode-Archive/tree/master/0724-find-pivot-index) |
 ## Design
