@@ -551,6 +551,7 @@ When you solve and submit any problem on [LeetCode](https://leetcode.com/), the 
 | [0001-two-sum](https://github.com/janak1284/LeetCode-Archive/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/janak1284/LeetCode-Archive/tree/master/0014-longest-common-prefix) |
 | [0027-remove-element](https://github.com/janak1284/LeetCode-Archive/tree/master/0027-remove-element) |
+| [0036-valid-sudoku](https://github.com/janak1284/LeetCode-Archive/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/janak1284/LeetCode-Archive/tree/master/0049-group-anagrams) |
 | [0118-pascals-triangle](https://github.com/janak1284/LeetCode-Archive/tree/master/0118-pascals-triangle) |
 | [0169-majority-element](https://github.com/janak1284/LeetCode-Archive/tree/master/0169-majority-element) |
@@ -572,6 +573,7 @@ When you solve and submit any problem on [LeetCode](https://leetcode.com/), the 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/janak1284/LeetCode-Archive/tree/master/0001-two-sum) |
+| [0036-valid-sudoku](https://github.com/janak1284/LeetCode-Archive/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/janak1284/LeetCode-Archive/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/janak1284/LeetCode-Archive/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/janak1284/LeetCode-Archive/tree/master/0205-isomorphic-strings) |
@@ -700,4 +702,8 @@ When you solve and submit any problem on [LeetCode](https://leetcode.com/), the 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/janak1284/LeetCode-Archive/tree/master/0347-top-k-frequent-elements) |
+## Matrix
+|  |
+| ------- |
+| [0036-valid-sudoku](https://github.com/janak1284/LeetCode-Archive/tree/master/0036-valid-sudoku) |
 <!---LeetCode Topics End-->
