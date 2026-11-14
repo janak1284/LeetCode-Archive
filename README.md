@@ -554,6 +554,7 @@ When you solve and submit any problem on [LeetCode](https://leetcode.com/), the 
 | [0036-valid-sudoku](https://github.com/janak1284/LeetCode-Archive/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/janak1284/LeetCode-Archive/tree/master/0049-group-anagrams) |
 | [0118-pascals-triangle](https://github.com/janak1284/LeetCode-Archive/tree/master/0118-pascals-triangle) |
+| [0128-longest-consecutive-sequence](https://github.com/janak1284/LeetCode-Archive/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/janak1284/LeetCode-Archive/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/janak1284/LeetCode-Archive/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/janak1284/LeetCode-Archive/tree/master/0238-product-of-array-except-self) |
@@ -575,6 +576,7 @@ When you solve and submit any problem on [LeetCode](https://leetcode.com/), the 
 | [0001-two-sum](https://github.com/janak1284/LeetCode-Archive/tree/master/0001-two-sum) |
 | [0036-valid-sudoku](https://github.com/janak1284/LeetCode-Archive/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/janak1284/LeetCode-Archive/tree/master/0049-group-anagrams) |
+| [0128-longest-consecutive-sequence](https://github.com/janak1284/LeetCode-Archive/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/janak1284/LeetCode-Archive/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/janak1284/LeetCode-Archive/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/janak1284/LeetCode-Archive/tree/master/0217-contains-duplicate) |
@@ -706,4 +708,8 @@ When you solve and submit any problem on [LeetCode](https://leetcode.com/), the 
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/janak1284/LeetCode-Archive/tree/master/0036-valid-sudoku) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/janak1284/LeetCode-Archive/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
