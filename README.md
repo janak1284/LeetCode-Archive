@@ -8,8 +8,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 > **Duration:** October 21, 2026 – January 31, 2027 (103 Days)  
 > **Pacing Strategy:** High-velocity weekday sprints (6/day) + Sunday catch-up buffers (2/day + buffer) + Exam streak keepers (1/day).
 
-[![Progress](https://img.shields.io/badge/Progress-27%2F450%20(6.0%25)-blue.svg)]()
-[![Milestone 1](https://img.shields.io/badge/Milestone%201-27%2F150-orange.svg)]()
+[![Progress](https://img.shields.io/badge/Progress-28%2F450%20(6.2%25)-blue.svg)]()
+[![Milestone 1](https://img.shields.io/badge/Milestone%201-28%2F150-orange.svg)]()
 [![Milestone 2](https://img.shields.io/badge/Milestone%202-0%2F150-yellow.svg)]()
 [![Milestone 3](https://img.shields.io/badge/Milestone%203-0%2F150-green.svg)]()
 
@@ -91,7 +91,7 @@ Problems strictly follow conceptual prerequisites (0 circular dependencies):
 | 26 | `2026-10-30` | Fri | ⚡ Sprint | Arrays & Hashing | **Product of Array Except Self** | 🟡 Medium | [Solve Problem](https://leetcode.com/problems/product-of-array-except-self/) | [x] |
 | 27 | `2026-10-30` | Fri | ⚡ Sprint | Arrays & Hashing | **Valid Sudoku** | 🟡 Medium | [Solve Problem](https://leetcode.com/problems/valid-sudoku/) | [x] |
 | 28 | `2026-10-30` | Fri | ⚡ Sprint | Arrays & Hashing | **Encode and Decode Strings** | 🟡 Medium | [Solve Problem](https://leetcode.com/problems/encode-and-decode-strings/) | [ ] |
-| 29 | `2026-10-30` | Fri | ⚡ Sprint | Arrays & Hashing | **Longest Consecutive Sequence** | 🟡 Medium | [Solve Problem](https://leetcode.com/problems/longest-consecutive-sequence/) | [ ] |
+| 29 | `2026-10-30` | Fri | ⚡ Sprint | Arrays & Hashing | **Longest Consecutive Sequence** | 🟡 Medium | [Solve Problem](https://leetcode.com/problems/longest-consecutive-sequence/) | [x] |
 | 30 | `2026-10-30` | Fri | ⚡ Sprint | Arrays & Hashing | **Sort Colors** | 🟡 Medium | [Solve Problem](https://leetcode.com/problems/sort-colors/) | [ ] |
 | 31 | `2026-10-30` | Fri | ⚡ Sprint | Arrays & Hashing | **Encode and Decode TinyURL** | 🟡 Medium | [Solve Problem](https://leetcode.com/problems/encode-and-decode-tinyurl/) | [ ] |
 | 32 | `2026-10-31` | Sat | ⚡ Sprint | Arrays & Hashing | **Brick Wall** | 🟡 Medium | [Solve Problem](https://leetcode.com/problems/brick-wall/) | [ ] |
