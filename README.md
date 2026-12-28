@@ -8,11 +8,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 > **Pace:** Flexible **2–3 problems/day** (1 minimum on busy/exam days) — sustainable daily momentum with zero backlog debt.
 
 <!-- PROGRESS_START -->
-[![Total Solved](https://img.shields.io/badge/Total%20Solved-28%20%2F%20450%20(6.2%25)-blue.svg)]()
+[![Total Solved](https://img.shields.io/badge/Total%20Solved-29%20%2F%20450%20(6.4%25)-blue.svg)]()
 [![Notebook Logged](https://img.shields.io/badge/Notebook%20Logged-0%20%2F%20450-purple.svg)]()
 [![Milestone 1](https://img.shields.io/badge/Milestone%201-28%20%2F%20150-orange.svg)]()
 [![Milestone 2](https://img.shields.io/badge/Milestone%202-0%20%2F%20150-yellow.svg)]()
-[![Milestone 3](https://img.shields.io/badge/Milestone%203-0%20%2F%20150-green.svg)]()
+[![Milestone 3](https://img.shields.io/badge/Milestone%203-1%20%2F%20150-green.svg)]()
 <!-- PROGRESS_END -->
 
 ---
@@ -517,7 +517,7 @@ Problems follow conceptual prerequisites with zero circular dependencies:
 | 426 | Math & Geometry | Set Matrix Zeroes | 🟡 Medium | [Solve Problem](https://leetcode.com/problems/set-matrix-zeroes/) | [ ] | - |
 | 427 | Math & Geometry | Happy Number | 🟢 Easy | [Solve Problem](https://leetcode.com/problems/happy-number/) | [ ] | - |
 | 428 | Math & Geometry | Plus One | 🟢 Easy | [Solve Problem](https://leetcode.com/problems/plus-one/) | [ ] | - |
-| 429 | Math & Geometry | Palindrome Number | 🟢 Easy | [Solve Problem](https://leetcode.com/problems/palindrome-number/) | [ ] | - |
+| 429 | Math & Geometry | Palindrome Number | 🟢 Easy | [Solve Problem](https://leetcode.com/problems/palindrome-number/) | [x] | - |
 | 430 | Math & Geometry | Ugly Number | 🟢 Easy | [Solve Problem](https://leetcode.com/problems/ugly-number/) | [ ] | - |
 | 431 | Math & Geometry | Shift 2D Grid | 🟢 Easy | [Solve Problem](https://leetcode.com/problems/shift-2d-grid/) | [ ] | - |
 | 432 | Math & Geometry | Roman to Integer | 🟢 Easy | [Solve Problem](https://leetcode.com/problems/roman-to-integer/) | [ ] | - |
