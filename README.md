@@ -716,4 +716,8 @@ When you solve and submit any problem on [LeetCode](https://leetcode.com/), the 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/janak1284/LeetCode-Archive/tree/master/0128-longest-consecutive-sequence) |
+## Math
+|  |
+| ------- |
+| [0009-palindrome-number](https://github.com/janak1284/LeetCode-Archive/tree/master/0009-palindrome-number) |
 <!---LeetCode Topics End-->
