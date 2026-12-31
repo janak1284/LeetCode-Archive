@@ -6,11 +6,8 @@ class Solution(object):
         :rtype: List[int]
         """
         seen = {}
-        for i,val in enumerate(nums):
-            complement = target - val
+        for i,num in enumerate(nums):
+            complement = target - num
             if complement in seen:
                 return [seen[complement],i]
-            seen[val] = i
-
-            
-        
+            seen[num] = i
